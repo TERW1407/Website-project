@@ -1,1 +1,11 @@
-
+#nav {
+                background-color: black;
+                color: white;
+                text-decoration: none;
+                padding: 15px;
+                border-radius: 15px;
+                align-self: center;
+                margin: 10px;
+                gap: 15px;
+                display: flex;
+            }
