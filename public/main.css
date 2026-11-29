@@ -9,3 +9,9 @@
                 gap: 15px;
                 display: flex;
             }
+            .spaced {                 
+                margin–bottom: 40px;
+                }
+            .padded {
+                padding: 100px;
+            }
