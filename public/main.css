@@ -28,8 +28,10 @@
             }
             .title{
                 color: white;
+                font-weight: 700;
             }
             .text{
                 color: #fcb001;
                 font-size: large;
+                font-weight: 800;
             }
