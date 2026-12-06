@@ -1,14 +1,129 @@
             @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
-            #nav {
-                background-color: rgb(35, 35, 35);
-                text-decoration: none;
-                padding: 15px;
-                border-radius: 15px;
-                align-self: center;
-                margin: 10px;
-                gap: 15px;
+            #menu-toggle {
+                position: fixed;
+                top: 15px;
+                left: 15px;
+                z-index: 30;
+                width: 48px;
+                height: 48px;
+                padding: 12px 10px;
                 display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                background: none;
+                border: none;
+                cursor: pointer;
+            }
+            #menu-toggle span {
+                display: block;
+                height: 3px;
+                background-color: #fcb001;
+                border-radius: 2px;
+                box-shadow: 0 0 4px 2px rgba(0, 0, 0, 0.9);
+                transition: transform 0.25s, opacity 0.25s;
+            }
+            .menu-open #menu-toggle span:nth-child(1) {
+                transform: translateY(10.5px) rotate(45deg);
+            }
+            .menu-open #menu-toggle span:nth-child(2) {
+                opacity: 0;
+            }
+            .menu-open #menu-toggle span:nth-child(3) {
+                transform: translateY(-10.5px) rotate(-45deg);
+            }
+            #nav {
+                position: fixed;
+                top: 0;
+                left: 0;
+                z-index: 20;
+                height: 100%;
+                width: 240px;
+                padding: 90px 20px 20px;
+                box-sizing: border-box;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                background-color: rgb(10, 10, 10);
+                transform: translateX(-100%);
+                visibility: hidden;
+                transition: transform 0.25s, visibility 0.25s;
+            }
+            .menu-open #nav {
+                transform: translateX(0);
+                visibility: visible;
+            }
+            #nav a {
+                color: white;
+                text-decoration: none;
+                font-size: 1.2rem;
+                font-weight: 600;
+                padding: 10px 14px;
+                border-radius: 8px;
+            }
+            #nav a:hover {
+                background-color: rgb(40, 40, 40);
+                color: #fcb001;
+            }
+            #nav-search {
+                margin-top: auto;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+            }
+            #search-toggle {
+                align-self: flex-start;
+                display: flex;
+                padding: 8px;
+                background: none;
+                border: none;
+                border-radius: 8px;
+                color: #fcb001;
+                cursor: pointer;
+            }
+            #search-toggle:hover {
+                background-color: rgb(40, 40, 40);
+            }
+            #search-input {
+                width: 100%;
+                box-sizing: border-box;
+                padding: 8px 12px;
+                font-family: inherit;
+                font-size: 1rem;
+                color: white;
+                background-color: rgb(30, 30, 30);
+                border: 1px solid rgb(70, 70, 70);
+                border-radius: 8px;
+                outline: none;
+            }
+            #search-input:focus {
+                border-color: #fcb001;
+            }
+            #search-results {
+                list-style: none;
+                margin: 6px 0 0;
+                padding: 0;
+            }
+            #search-results a {
+                display: block;
+                font-size: 1rem;
+            }
+            #search-results .no-results {
+                color: rgb(150, 150, 150);
+                padding: 8px 14px;
+            }
+            #menu-backdrop {
+                position: fixed;
+                inset: 0;
+                z-index: 10;
+                background-color: rgba(0, 0, 0, 0.5);
+                opacity: 0;
+                pointer-events: none;
+                transition: opacity 0.25s;
+            }
+            .menu-open #menu-backdrop {
+                opacity: 1;
+                pointer-events: auto;
             }
             .spaced {                 
                 margin-bottom: 100px;
@@ -32,6 +147,16 @@
             }
             .text{
                 color: #fcb001;
-                font-size: large;
+                font-size: 1.5rem;
+                line-height: 1.8;
                 font-weight: 800;
+            }
+            .banner{
+                display: block;
+                width: 100%;
+                height: auto;
+                aspect-ratio: 4 / 1;
+                max-height: 400px;
+                object-fit: cover;
+                object-position: center;
             }
