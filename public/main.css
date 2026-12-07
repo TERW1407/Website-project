@@ -125,14 +125,13 @@
                 opacity: 1;
                 pointer-events: auto;
             }
-            .spaced {                 
-                margin-bottom: 100px;
-                }
             .padded {
                 padding: 100px;
             }
-            .side-spaced {                 
+            .spaced {                 
                 margin-left: 100px;
+                margin-right: 100px;
+                margin-bottom: 100px;
                 }
             .centered{
                 align-self: center;
