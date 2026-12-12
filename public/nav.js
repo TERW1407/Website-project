@@ -3,12 +3,12 @@ const SITE_PAGES = [
     {
         title: "Home",
         url: "index.html",
-        keywords: "history hive personalized learning lessons events quizzes about",
+        keywords: "history hive personalized learning events quizzes about",
     },
     {
-        title: "Games",
-        url: "games.html",
-        keywords: "games educational play quiz activities",
+        title: "Lessons",
+        url: "lessons.html",
+        keywords: "lessons educational play quiz activities",
     },
 ];
 
