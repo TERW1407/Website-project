@@ -53,7 +53,7 @@
             .menu-open #nav {
                 transform: translateX(0);
                 visibility: visible;
-                box-shadow: 0 0 rgba(0, 0, 100, 100);
+
             }
             #nav a {
                 color: white;
@@ -62,19 +62,20 @@
                 font-weight: 600;
                 padding: 10px 14px;
                 border-radius: 8px;
-                box-shadow: 0 0 rgba(0, 0, 100, 100);
             }
             #nav a:hover {
-                background-color: rgb(40, 40, 40);
-                color: #fcb001;
+                
+                
                 box-shadow: 0 0 rgba(0, 0, 100, 100);
+                color: #fcb001;
+
             }
             #nav-search {
                 margin-top: auto;
                 display: flex;
                 flex-direction: column;
                 gap: 10px;
-                box-shadow: 0 0 rgba(0, 0, 100, 100);
+
             }
             #search-toggle {
                 align-self: flex-start;
@@ -85,7 +86,7 @@
                 border-radius: 8px;
                 color: #fcb001;
                 cursor: pointer;
-                
+
             }
             #search-toggle:hover {
                 background-color: rgb(40, 40, 40);
